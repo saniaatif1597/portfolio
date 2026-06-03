@@ -28,12 +28,12 @@ Docker · Kubernetes · GitHub Actions · Managed Identity
 
 | Repo | What it does | Key result |
 |------|-------------|------------|
-| **clip_flickr8k** | CLIP from scratch — ResNet50 + DistilBERT, contrastive loss | 85%+ zero-shot accuracy |
-| **azure-taskflow-pipeline** | Event-driven pipeline: Durable Functions → AKS → ACI → Blob PDF | Full CI/CD on Azure |
-| **transformers_from_scratch** | Decoder-only GPT trained on movie scripts | Coherent text generation |
-| **gnn_maze_navigation** | GraphSAGE imitating Dijkstra in grid mazes | >90% path overlap on unseen mazes |
-| **rag_pipeline_databricks** | RAG on Databricks: semantic chunking + LangGraph adaptive workflow + MCP agent | Fixed vs semantic chunking comparison |
-| **llm_agent_game_dev** | 5-agent LangGraph system that writes, tests, and iterates a Pygame game | Human-in-the-loop code generation |
+| clip_flickr8k | CLIP from scratch — ResNet50 + DistilBERT, contrastive loss | 85%+ zero-shot accuracy |
+| azure-taskflow-pipelin/CS487-PA4 | Event-driven pipeline: Durable Functions → AKS → ACI → Blob PDF | Full CI/CD on Azure |
+| transformers_from_scratch | Decoder-only GPT trained on movie scripts | Coherent text generation |
+| gnn_maze_navigation | GraphSAGE imitating Dijkstra in grid mazes | >90% path overlap on unseen mazes |
+| rag_pipeline_databricks | RAG on Databricks: semantic chunking + LangGraph adaptive workflow + MCP agent | Fixed vs semantic chunking comparison |
+| llm_agent_game_dev | 5-agent LangGraph system that writes, tests, and iterates a Pygame game | Human-in-the-loop code generation |
 
 ---
 
@@ -54,6 +54,6 @@ Docker · Kubernetes · GitHub Actions · Managed Identity
 
 ##  Get in Touch
 
--  saniaatif484@gmail.com 
+- 📧 saniaatif484@gmail.com   
 -  Open to remote entry-level roles worldwide (ML Engineer · Cloud AI · Data Scientist · MLOps)  
 -  Willing to discuss relocation · No sponsorship needed for remote contract work
